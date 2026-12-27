@@ -18,3 +18,8 @@ Added the agent guide, logs and checks. See `CHANGELOG.md`.
 - **Not done:** No decisions were found to record in `docs/decisions.md`.
 - **Not verified:** the CI workflow has not run on GitHub. History from before today covers only what commits and files state.
 - **Next step:** review and merge the PR.
+
+## Merge, 2026-12-27
+> merge everything in the dev, make sure everything is aligned, everything is working, everything is fine, there is no issues and all.
+
+Three files clashed with the older version on `dev`. Kept this branch, whose README is the same as `main`. The older README had a venue table and blank "what we built" fields; they are still in git history.

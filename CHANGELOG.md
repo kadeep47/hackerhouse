@@ -2,6 +2,12 @@
 
 Newest first. Headings: Added, Changed, Fixed, Hotfix, Removed. Rejected ideas go in `docs/decisions.md`.
 
+## 2026-12-27
+### Changed
+- Merged with `dev`. `README.md` now matches `main`, which has the confirmed team, bounty and prize.
+### Removed
+- The CI workflow; checks run locally.
+
 ## 2026-12-23
 ### Added
 - Tracking files and checks: prompt log, decision log, changelog, `GEMINI.md`, repo-check scripts, CI workflow and PR template.
