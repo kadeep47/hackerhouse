@@ -1,9 +1,29 @@
 # Changelog
 
+Newest first. Headings: Added, Changed, Fixed, Hotfix, Removed. Rejected ideas go in `docs/decisions.md`.
+
+## 2026-12-27
+### Changed
+- Merged with `dev`. `README.md` now matches `main`, which has the confirmed team, bounty and prize.
+### Removed
+- The CI workflow; checks run locally.
+
+## 2026-12-23
+### Added
+- Tracking files and checks: prompt log, decision log, changelog, `GEMINI.md`, repo-check scripts, CI workflow and PR template.
+- `AGENTS.md` and `CLAUDE.md`.
+
+## 2026-12-20
+### Added
+- Details of the bounty won at the event.
+
+### Fixed
+- Corrected the sponsor's name.
+
 ## 2026-12-16
-- Documented verified Solana Bengaluru Hacker House details from Gmail (14 Sep 2023 Opening Mixer at Hilton Bengaluru Embassy Manyata Business Park, Eventbrite order `#7711900969`, Superteam Earn onboarding 17 Sep 2023).
-- Added Jayesh Sharma's verified LinkedIn profile and placeholders for project/Loom details.
-- Added `AGENTS.md` and `CHANGELOG.md` per `kadeep47/agents-workflow`.
+### Added
+- Record of the Bengaluru Hacker House event and team.
 
 ## 2023-09-15
-- Initial repository commit (`754824f`).
+### Added
+- Initial commit.
